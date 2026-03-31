@@ -1,0 +1,23 @@
+Checking Ollama connection (model: llama3)...
+Traceback (most recent call last):
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 48, in check_ollama
+    print("\u2705 Ollama connection successful.")
+  File "C:\Users\thabi\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 216, in <module>
+    main()
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 170, in main
+    if not check_ollama():
+           ^^^^^^^^^^^^^^
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 52, in check_ollama
+    print(f"\u26a0\ufe0f Warning: Could not verify model list: {e}")
+  File "C:\Users\thabi\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>

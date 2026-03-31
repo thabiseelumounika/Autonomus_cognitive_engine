@@ -1,0 +1,25 @@
+Checking Ollama connection (model: llama3)...
+? Ollama connection successful.
+? Main Agent Started
+Type 'quit' to exit.
+
+? Try these tasks:
+   1. Search: 'Search for the latest AI news'
+   2. Summarize: 'Summarize the benefits of exercise'
+   3. Chat: 'Tell me a joke' or 'What is Python?'
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+
+I'm happy to help! However, I need a bit more context about what you'd like me to "tell" you. Could you please provide more information or clarify your request?
+? LangSmith Trace Completed: Main Agent Execution
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+
+I'm happy to help! However, I need a bit more context from you. Could you please clarify what you mean by "me"? Are you referring to yourself, or is there something specific you'd like to know about the concept of "me"?
+? LangSmith Trace Completed: Main Agent Execution
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+

@@ -1,0 +1,8 @@
+Title: How AI Is Transforming Supply Chain Management | Gartner
+Content: November 6, 2024 - Supply chain AI encompasses the use of AI and machine learning (ML) to interpret data, support decision-making, and automate processes across the supply chain . This includes predictive analytics, optimization, and automation of routine tasks ...
+
+Title: Artificial Intelligence in Supply Chain: Revolutionizing Industry 2026
+Content: 3 weeks ago - A reputed artificial intelligence services company like Appinventiv first begins with establishing the goals you hope to accomplish by integrating data analytics and AI in supply chain. The AI/ML experts, after discussion with the stakeholder, determine which particular fields, such as demand forecasting, inventory optimization, route optimization, or risk management, AI can be utilized in.
+
+Title: What is AI in Supply Chain Management? Examples and Use Cases | SAP
+Content: A wide range of AI technologies are used in supply chain management, including process automation, optimization algorithms, data-driven machine learning models, and generative AI. While some AI applications are trained on extensive datasets from various supply chain stages, others use predefined rules or mathematical models.

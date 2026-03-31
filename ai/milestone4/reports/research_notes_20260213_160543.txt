@@ -1,0 +1,8 @@
+Title: Predictions of Future Global Climate | Center for Science Education
+Content: Climate models predict that Earth’s global average temperate will rise in the future. By the end of the century, 2°C of warming may be inevitable and, if greenhouse gases continue to rise at current levels, warming of about 4°C (7.2°F) can be expected . Only with swift action to reduce ...
+
+Title: Climate Models | NOAA Climate.gov
+Content: Building and running a climate model is complex process of identifying and quantifying Earth system processes, representing them with mathematical equations, setting variables to represent initial conditions and subsequent changes in climate forcing, and repeatedly solving the equations using powerful supercomputers.
+
+Title: How Do We Predict Climate Change? Climate Models Explained - Caltech Science Exchange
+Content: Models agree that the climate is changing because of human activity and that the average global temperature and the sea level will continue to rise . They also agree that weather patterns will change.

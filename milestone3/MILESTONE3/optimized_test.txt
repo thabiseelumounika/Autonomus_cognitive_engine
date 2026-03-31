@@ -1,0 +1,37 @@
+Checking Ollama connection (model: llama3)...
+? Ollama connection successful.
+? Main Agent Started
+Type 'quit' to exit.
+
+Traceback (most recent call last):
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+? LangSmith Trace Completed: Main Agent Execution
+
+? Final Output:
+A Python enthusiast!
+
+Python is a high-level programming language known for its simplicity, readability, and ease of use. It's often used for web development, data analysis, artificial intelligence, and more.
+
+If you're new to Python, I can help you get started with some basic syntax and concepts. If you have a specific question or project in mind, feel free to ask!
+
+What would you like to know about Python?
+
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 197, in main
+    builder.add_node("router_node", router_node)
+                             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thabi\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f9e0' in position 2: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 235, in <module>
+    initial_state = {"messages": [HumanMessage(content=user_input)]}
+^^^^^^
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 199, in main
+    
+EOFError: EOF when reading a line
+Enter your task: 

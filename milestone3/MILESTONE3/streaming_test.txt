@@ -1,0 +1,90 @@
+Checking Ollama connection (model: llama3)...
+? Ollama connection successful.
+? Main Agent Started
+Type 'quit' to exit.
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+I'm happy to help!
+
+Since your input is "tell", I'll assume you're asking me to provide information or explain something. Here's a helpful response:
+
+What would you like me to tell you? Are you looking for general knowledge, coding assistance, or perhaps some Python help? Let me know, and I'll do my best to provide a clear and concise answer!
+? LangSmith Trace Completed: Main Agent Execution
+
+? Final Output:
+I'm happy to help!
+
+Since your input is "tell", I'll assume you're asking me to provide information or explain something. Here's a helpful response:
+
+What would you like me to tell you? Are you looking for general knowledge, coding assistance, or perhaps some Python help? Let me know, and I'll do my best to provide a clear and concise answer!
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+I'm happy to help!
+
+Since your input is simply "me", I'll assume you're looking for some self-reflection or introspection.
+
+As a friendly AI assistant, I'd like to ask: What do you mean by "me"? Are you referring to yourself, your identity, or something else entirely?
+? LangSmith Trace Completed: Main Agent Execution
+
+? Final Output:
+I'm happy to help!
+
+Since your input is simply "me", I'll assume you're looking for some self-reflection or introspection.
+
+As a friendly AI assistant, I'd like to ask: What do you mean by "me"? Are you referring to yourself, your identity, or something else entirely?
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+I'm happy to help! However, I need more context or information from you. The input "a" is not specific enough for me to provide a meaningful response.
+
+Could you please clarify what you mean by "a"? Are you asking a question, seeking general knowledge, or perhaps looking for coding assistance?
+? LangSmith Trace Completed: Main Agent Execution
+
+? Final Output:
+I'm happy to help! However, I need more context or information from you. The input "a" is not specific enough for me to provide a meaningful response.
+
+Could you please clarify what you mean by "a"? Are you asking a question, seeking general knowledge, or perhaps looking for coding assistance?
+
+Enter your task: 
+? LangSmith Trace Started: Main Agent Execution
+A joke, you say?
+
+Here's one for you:
+
+Why don't scientists trust atoms?
+Because they make up everything!
+
+I hope that brought a smile to your face!
+? LangSmith Trace Completed: Main Agent Execution
+
+? Final Output:
+A joke, you say?
+
+Here's one for you:
+
+Why don't scientists trust atoms?
+Because they make up everything!
+
+I hope that brought a smile to your face!
+
+Traceback (most recent call last):
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 221, in main
+    safe_print("Type 'quit' to exit.")
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\thabi\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f9e0' in position 2: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 259, in <module>
+    
+  File "C:\Users\thabi\OneDrive\Desktop\milestone3\MILESTONE3\main_agent.py", line 223, in main
+    safe_print("   1. Search: 'Search for the latest AI news'")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError: EOF when reading a line
+Enter your task: 
